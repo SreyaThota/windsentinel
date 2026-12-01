@@ -3,7 +3,10 @@
 **Early-warning anomaly detection for wind turbines combining a LightGBM Normal Behaviour Model, empirical power-curve monitoring, SHAP attributions, and plain-language field technician alerts.**
 
 > **Live Demo:** Deploy directly to Streamlit Community Cloud (`app/streamlit_app.py`) using the precomputed `artifacts/*.parquet` files — zero raw data download or API key required.  
-> **Demo Replay:** *(Record a 30-second GIF of the `KWF2` Oct 2022 Failure Replay page and save it to `docs/demo.gif`)*
+
+![WindSentinel replay: KWF2 generator fan overload, Oct 2022. The thermal alert fires about 68 hours before the logged stop.](docs/demo.gif)
+
+*Replay of turbine KWF2, 22–28 Oct 2022: the bearing temperature drifts above the model's expected value and alert ALT-0154 fires about 68 hours before the "Overload generator fan 1" stop.*
 
 ---
 
