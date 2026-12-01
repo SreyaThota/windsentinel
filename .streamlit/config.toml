@@ -1,0 +1,28 @@
+[theme]
+base = "dark"
+primaryColor = "#38bdf8"
+backgroundColor = "#0b1120"
+secondaryBackgroundColor = "#111827"
+codeBackgroundColor = "#0f172a"
+textColor = "#e2e8f0"
+linkColor = "#38bdf8"
+borderColor = "#1e293b"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "6px"
+buttonRadius = "6px"
+font = "'Inter', 'Segoe UI', sans-serif"
+codeFont = "'JetBrains Mono', 'Fira Code', monospace"
+baseFontSize = 14
+headingFontSizes = ["28px", "22px", "18px", "16px", "14px", "12px"]
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+linkUnderline = false
+chartCategoricalColors = ["#38bdf8", "#34d399", "#fbbf24", "#f87171", "#a78bfa", "#fb923c"]
+
+[theme.sidebar]
+backgroundColor = "#0f172a"
+secondaryBackgroundColor = "#1e293b"
+borderColor = "#1e293b"
+
+[server]
+headless = true
