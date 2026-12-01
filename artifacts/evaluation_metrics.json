@@ -1,0 +1,104 @@
+{
+  "threshold_c": 4.024,
+  "threshold_percentile": 99.5,
+  "ewma_span_steps": 6,
+  "persistence_steps": 6,
+  "results": {
+    "thermal_nbm": {
+      "test": {
+        "eval_window": "Test (2022 May-Dec)",
+        "eval_months": 8.05,
+        "n_turbines": 6,
+        "total_forced_outages": 19,
+        "detected_forced_outages": 4,
+        "detection_rate_pct": 21.1,
+        "thermal_drivetrain_outages": 10,
+        "detected_thermal_drivetrain": 3,
+        "thermal_detection_rate_pct": 30.0,
+        "median_lead_time_hours": 34.95,
+        "iqr_lead_time_hours": [
+          1.43,
+          69.03
+        ],
+        "total_alerts": 140,
+        "alerts_preceding_forced_outage": 6,
+        "alerts_preceding_any_stop": 33,
+        "false_alerts_strict": 134,
+        "false_alerts_per_turbine_month_strict": 2.77,
+        "false_alerts_vs_any_stop": 107,
+        "false_alerts_per_turbine_month_vs_any_stop": 2.22
+      },
+      "full_2022": {
+        "eval_window": "Full 2022 (Val+Test)",
+        "eval_months": 11.99,
+        "n_turbines": 6,
+        "total_forced_outages": 49,
+        "detected_forced_outages": 5,
+        "detection_rate_pct": 10.2,
+        "thermal_drivetrain_outages": 13,
+        "detected_thermal_drivetrain": 3,
+        "thermal_detection_rate_pct": 23.1,
+        "median_lead_time_hours": 68.44,
+        "iqr_lead_time_hours": [
+          1.45,
+          70.52
+        ],
+        "total_alerts": 159,
+        "alerts_preceding_forced_outage": 7,
+        "alerts_preceding_any_stop": 34,
+        "false_alerts_strict": 152,
+        "false_alerts_per_turbine_month_strict": 2.11,
+        "false_alerts_vs_any_stop": 125,
+        "false_alerts_per_turbine_month_vs_any_stop": 1.74
+      }
+    },
+    "combined_thermal_and_power": {
+      "test": {
+        "eval_window": "Test (2022 May-Dec)",
+        "eval_months": 8.05,
+        "n_turbines": 6,
+        "total_forced_outages": 19,
+        "detected_forced_outages": 7,
+        "detection_rate_pct": 36.8,
+        "thermal_drivetrain_outages": 10,
+        "detected_thermal_drivetrain": 4,
+        "thermal_detection_rate_pct": 40.0,
+        "median_lead_time_hours": 14.86,
+        "iqr_lead_time_hours": [
+          8.57,
+          65.33
+        ],
+        "total_alerts": 288,
+        "alerts_preceding_forced_outage": 14,
+        "alerts_preceding_any_stop": 66,
+        "false_alerts_strict": 274,
+        "false_alerts_per_turbine_month_strict": 5.67,
+        "false_alerts_vs_any_stop": 222,
+        "false_alerts_per_turbine_month_vs_any_stop": 4.6
+      },
+      "full_2022": {
+        "eval_window": "Full 2022 (Val+Test)",
+        "eval_months": 11.99,
+        "n_turbines": 6,
+        "total_forced_outages": 49,
+        "detected_forced_outages": 8,
+        "detection_rate_pct": 16.3,
+        "thermal_drivetrain_outages": 13,
+        "detected_thermal_drivetrain": 4,
+        "thermal_detection_rate_pct": 30.8,
+        "median_lead_time_hours": 38.55,
+        "iqr_lead_time_hours": [
+          9.06,
+          68.96
+        ],
+        "total_alerts": 316,
+        "alerts_preceding_forced_outage": 15,
+        "alerts_preceding_any_stop": 69,
+        "false_alerts_strict": 301,
+        "false_alerts_per_turbine_month_strict": 4.18,
+        "false_alerts_vs_any_stop": 247,
+        "false_alerts_per_turbine_month_vs_any_stop": 3.43
+      }
+    }
+  }
+}
